@@ -417,7 +417,6 @@
 )
 
 ;; Treasury Management
-
 (define-public (deposit-to-treasury (amount uint))
   (begin
     (try! (stx-transfer? amount tx-sender (as-contract tx-sender)))
