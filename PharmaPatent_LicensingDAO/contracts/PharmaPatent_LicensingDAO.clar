@@ -173,7 +173,6 @@
 )
 
 ;; Patent Management
-
 (define-public (register-patent 
   (title (string-ascii 100))
   (description (string-ascii 500))
