@@ -296,7 +296,6 @@
 )
 
 ;; Governance Functions
-
 (define-public (create-proposal
   (proposal-type (string-ascii 50))
   (target-id uint)
