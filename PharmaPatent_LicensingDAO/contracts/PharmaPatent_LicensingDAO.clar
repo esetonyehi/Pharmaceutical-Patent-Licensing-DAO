@@ -143,7 +143,6 @@
 )
 
 ;; Governance token functions
-
 (define-public (mint-tokens (recipient principal) (amount uint))
   (begin
     (asserts! (is-eq tx-sender contract-owner) err-owner-only)
