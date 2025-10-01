@@ -42,7 +42,6 @@
     total-licenses: uint
   }
 )
-
 ;; License Registry
 (define-map licenses
   { license-id: uint }
