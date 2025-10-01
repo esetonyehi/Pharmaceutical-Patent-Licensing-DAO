@@ -54,7 +54,6 @@
     status: (string-ascii 20) ;; "active", "expired", "revoked"
   }
 )
-
 ;; Governance Proposals
 (define-map proposals
   { proposal-id: uint }
